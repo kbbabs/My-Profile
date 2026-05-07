@@ -1,7 +1,7 @@
 # My-Profile
 
 Hi there, I’m Adekunbi Babatunde.
-I am a Security Operations Center (SOC) Analyst with strong expertise in network security, vulnerability assessment, and infrastructure administration across both Windows and Linux environments. My experience spans Azure cloud services, hybrid infrastructures, firewall and VPN implementation, security monitoring, and compliance frameworks including NIST CSF, ISO 27001/27002, COBIT, and NIST 800-53.
+I am a professional Security Operations Center (SOC) Analyst with strong expertise in network security, vulnerability assessment, and infrastructure administration across Windows and Linux environments. My experience spans Azure cloud services, hybrid infrastructures, firewall and VPN implementation, security monitoring, and compliance frameworks including NIST CSF, ISO 27001/27002, COBIT, and NIST 800-53.
 With a solid foundation in troubleshooting, technical communication, and security risk management, I excel at identifying threats, strengthening defenses, and supporting secure, resilient IT operations.
 ________________________________________
 🔧 Core Skills & Technologies
